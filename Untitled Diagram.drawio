@@ -1,0 +1,124 @@
+<mxfile host="app.diagrams.net">
+  <diagram name="Page-1" id="UnEkNQgUan56ZmMY9-Gr">
+    <mxGraphModel dx="1602" dy="570" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="850" pageHeight="1100" math="0" shadow="1">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="DRypCOpaWV1u6YUgDZ1p-3" parent="1" style="swimlane;fontStyle=1;align=center;verticalAlign=top;childLayout=stackLayout;horizontal=1;startSize=50;horizontalStack=0;resizeParent=1;resizeParentMax=0;resizeLast=0;collapsible=1;marginBottom=0;whiteSpace=wrap;html=1;swimlaneFillColor=default;shadow=1;fillColor=#A8DADC;strokeColor=#457B9D;labelBackgroundColor=none;fontColor=#1D3557;rounded=0;" value="abstract&lt;div&gt;&lt;i&gt;&amp;lt;User&amp;gt;&lt;/i&gt;&lt;/div&gt;" vertex="1">
+          <mxGeometry height="190" width="250" x="320" y="40" as="geometry" />
+        </mxCell>
+        <mxCell id="DRypCOpaWV1u6YUgDZ1p-4" parent="DRypCOpaWV1u6YUgDZ1p-3" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;html=1;labelBackgroundColor=none;fontColor=#1D3557;rounded=0;" value="#name : String&amp;nbsp;&lt;div&gt;#phone : String&amp;nbsp;&lt;/div&gt;&lt;div&gt;#credit : double&lt;/div&gt;&lt;div&gt;#acountNumber : String&lt;/div&gt;" vertex="1">
+          <mxGeometry height="80" width="250" y="50" as="geometry" />
+        </mxCell>
+        <mxCell id="DRypCOpaWV1u6YUgDZ1p-5" parent="DRypCOpaWV1u6YUgDZ1p-3" style="line;strokeWidth=1;fillColor=none;align=left;verticalAlign=middle;spacingTop=-1;spacingLeft=3;spacingRight=3;rotatable=0;labelPosition=right;points=[];portConstraint=eastwest;strokeColor=#457B9D;labelPerimeter=1;labelBackgroundColor=none;fontColor=#1D3557;rounded=0;" value="" vertex="1">
+          <mxGeometry height="8" width="250" y="130" as="geometry" />
+        </mxCell>
+        <mxCell id="DRypCOpaWV1u6YUgDZ1p-6" parent="DRypCOpaWV1u6YUgDZ1p-3" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;html=1;labelBackgroundColor=none;fontColor=#1D3557;rounded=0;" value="+increaseCredit (amount : double) : void&lt;div&gt;&amp;nbsp;&lt;span style=&quot;background-color: transparent; color: light-dark(#000000, var(--ge-light-color, #ffffff));&quot;&gt;+decreaseCredit (amount : double) : void&lt;/span&gt;&lt;/div&gt;&lt;div&gt;&amp;nbsp;&lt;/div&gt;" vertex="1">
+          <mxGeometry height="52" width="250" y="138" as="geometry" />
+        </mxCell>
+        <mxCell id="DRypCOpaWV1u6YUgDZ1p-7" parent="1" style="swimlane;fontStyle=1;align=center;verticalAlign=top;childLayout=stackLayout;horizontal=1;startSize=26;horizontalStack=0;resizeParent=1;resizeParentMax=0;resizeLast=0;collapsible=1;marginBottom=0;whiteSpace=wrap;html=1;labelBackgroundColor=none;fillColor=#A8DADC;strokeColor=#457B9D;fontColor=#1D3557;" value="Passenger" vertex="1">
+          <mxGeometry height="170" width="200" x="20" y="280" as="geometry">
+            <mxRectangle height="30" width="100" x="70" y="250" as="alternateBounds" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="DRypCOpaWV1u6YUgDZ1p-8" parent="DRypCOpaWV1u6YUgDZ1p-7" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;html=1;labelBackgroundColor=none;fontColor=#1D3557;" value="-location : Location" vertex="1">
+          <mxGeometry height="26" width="200" y="26" as="geometry" />
+        </mxCell>
+        <mxCell id="DRypCOpaWV1u6YUgDZ1p-9" parent="DRypCOpaWV1u6YUgDZ1p-7" style="line;strokeWidth=1;fillColor=none;align=left;verticalAlign=middle;spacingTop=-1;spacingLeft=3;spacingRight=3;rotatable=0;labelPosition=right;points=[];portConstraint=eastwest;strokeColor=#457B9D;labelPerimeter=1;labelBackgroundColor=none;fontColor=#1D3557;" value="" vertex="1">
+          <mxGeometry height="8" width="200" y="52" as="geometry" />
+        </mxCell>
+        <mxCell id="DRypCOpaWV1u6YUgDZ1p-10" parent="DRypCOpaWV1u6YUgDZ1p-7" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;html=1;labelBackgroundColor=none;fontColor=#1D3557;" value="+ requestTrip(origin: Location, destination: Location,&lt;div&gt;taxiType :String,&amp;nbsp;&lt;span style=&quot;background-color: transparent; color: light-dark(#000000, var(--ge-light-color, #ffffff));&quot;&gt;womanOnly: boolean,&lt;/span&gt;&lt;/div&gt;&lt;div&gt;&lt;span style=&quot;background-color: transparent; color: light-dark(#000000, var(--ge-light-color, #ffffff));&quot;&gt;preferred: Driver): Trip&lt;/span&gt;&lt;/div&gt;&lt;div&gt;&lt;br&gt;&lt;/div&gt;" vertex="1">
+          <mxGeometry height="110" width="200" y="60" as="geometry" />
+        </mxCell>
+        <mxCell id="DRypCOpaWV1u6YUgDZ1p-12" parent="1" style="swimlane;fontStyle=1;align=center;verticalAlign=top;childLayout=stackLayout;horizontal=1;startSize=26;horizontalStack=0;resizeParent=1;resizeParentMax=0;resizeLast=0;collapsible=1;marginBottom=0;whiteSpace=wrap;html=1;strokeColor=#457B9D;fontColor=#1D3557;fillColor=#A8DADC;" value="Driver" vertex="1">
+          <mxGeometry height="188" width="230" x="610" y="276" as="geometry" />
+        </mxCell>
+        <mxCell id="DRypCOpaWV1u6YUgDZ1p-13" parent="DRypCOpaWV1u6YUgDZ1p-12" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;html=1;fontColor=#1D3557;" value="&lt;div&gt;- nationalId: String&lt;/div&gt;&lt;div&gt;- gender: String&lt;/div&gt;&lt;div&gt;- taxiType: String&lt;/div&gt;&lt;div&gt;- location: Location&lt;/div&gt;&lt;div&gt;- trips: ArrayList&amp;lt;Trip&amp;gt;&lt;/div&gt;" vertex="1">
+          <mxGeometry height="94" width="230" y="26" as="geometry" />
+        </mxCell>
+        <mxCell id="DRypCOpaWV1u6YUgDZ1p-14" parent="DRypCOpaWV1u6YUgDZ1p-12" style="line;strokeWidth=1;fillColor=none;align=left;verticalAlign=middle;spacingTop=-1;spacingLeft=3;spacingRight=3;rotatable=0;labelPosition=right;points=[];portConstraint=eastwest;strokeColor=inherit;labelPerimeter=1;fontColor=#1D3557;" value="" vertex="1">
+          <mxGeometry height="8" width="230" y="120" as="geometry" />
+        </mxCell>
+        <mxCell id="DRypCOpaWV1u6YUgDZ1p-15" parent="DRypCOpaWV1u6YUgDZ1p-12" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;html=1;fontColor=#1D3557;" value="&lt;div&gt;+ addTrip(trip: Trip): void&lt;/div&gt;&lt;div&gt;+ getMonthlyIncome(month: int): double&lt;/div&gt;" vertex="1">
+          <mxGeometry height="60" width="230" y="128" as="geometry" />
+        </mxCell>
+        <mxCell id="DRypCOpaWV1u6YUgDZ1p-17" parent="1" style="swimlane;fontStyle=1;align=center;verticalAlign=top;childLayout=stackLayout;horizontal=1;startSize=26;horizontalStack=0;resizeParent=1;resizeParentMax=0;resizeLast=0;collapsible=1;marginBottom=0;whiteSpace=wrap;html=1;strokeColor=#457B9D;fontColor=#1D3557;fillColor=#A8DADC;" value="Manager" vertex="1">
+          <mxGeometry height="180" width="230" x="290" y="320" as="geometry" />
+        </mxCell>
+        <mxCell id="DRypCOpaWV1u6YUgDZ1p-18" parent="DRypCOpaWV1u6YUgDZ1p-17" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;html=1;fontColor=#1D3557;" value="&lt;div&gt;- nationalId: String&lt;/div&gt;&lt;div&gt;- commissionRate: double&lt;/div&gt;&lt;div&gt;- drivers: ArrayList&amp;lt;Driver&amp;gt;&lt;/div&gt;" vertex="1">
+          <mxGeometry height="54" width="230" y="26" as="geometry" />
+        </mxCell>
+        <mxCell id="DRypCOpaWV1u6YUgDZ1p-19" parent="DRypCOpaWV1u6YUgDZ1p-17" style="line;strokeWidth=1;fillColor=none;align=left;verticalAlign=middle;spacingTop=-1;spacingLeft=3;spacingRight=3;rotatable=0;labelPosition=right;points=[];portConstraint=eastwest;strokeColor=inherit;labelPerimeter=1;fontColor=#1D3557;" value="" vertex="1">
+          <mxGeometry height="8" width="230" y="80" as="geometry" />
+        </mxCell>
+        <mxCell id="DRypCOpaWV1u6YUgDZ1p-20" parent="DRypCOpaWV1u6YUgDZ1p-17" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;html=1;fontColor=#1D3557;" value="&lt;div&gt;+ findDriver(trip: Trip): Driver&lt;/div&gt;&lt;div&gt;+ sendContacts(trip: Trip): void&lt;/div&gt;&lt;div&gt;+ calculateFare(trip: Trip): double&lt;/div&gt;&lt;div&gt;+ finishTrip(trip: Trip): void&lt;/div&gt;&lt;div&gt;+ collectMonthlyShare(month: int): void&lt;/div&gt;" vertex="1">
+          <mxGeometry height="92" width="230" y="88" as="geometry" />
+        </mxCell>
+        <mxCell id="DRypCOpaWV1u6YUgDZ1p-22" edge="1" parent="1" source="DRypCOpaWV1u6YUgDZ1p-17" style="endArrow=block;endSize=16;endFill=0;html=1;rounded=0;strokeColor=light-dark(#000000, #6493b0);fontColor=#1D3557;defaultLabelBackgroundColor=page;labelPadding=0 4;fillColor=#A8DADC;entryX=0.349;entryY=1.07;entryDx=0;entryDy=0;entryPerimeter=0;" target="DRypCOpaWV1u6YUgDZ1p-6" value="Extends">
+          <mxGeometry relative="1" width="160" as="geometry">
+            <mxPoint x="330" y="610" as="sourcePoint" />
+            <mxPoint x="440" y="270" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="DRypCOpaWV1u6YUgDZ1p-27" edge="1" parent="1" source="DRypCOpaWV1u6YUgDZ1p-12" style="endArrow=diamondThin;endFill=0;endSize=24;html=1;rounded=0;strokeColor=#000000;fontColor=#1D3557;defaultLabelBackgroundColor=page;labelPadding=0 4;fillColor=#A8DADC;exitX=0;exitY=0.75;exitDx=0;exitDy=0;entryX=0.997;entryY=0.095;entryDx=0;entryDy=0;entryPerimeter=0;" target="DRypCOpaWV1u6YUgDZ1p-20" value="">
+          <mxGeometry relative="1" width="160" as="geometry">
+            <mxPoint x="360" y="420" as="sourcePoint" />
+            <mxPoint x="520" y="420" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="DRypCOpaWV1u6YUgDZ1p-28" parent="1" style="swimlane;fontStyle=1;align=center;verticalAlign=top;childLayout=stackLayout;horizontal=1;startSize=26;horizontalStack=0;resizeParent=1;resizeParentMax=0;resizeLast=0;collapsible=1;marginBottom=0;whiteSpace=wrap;html=1;strokeColor=#457B9D;fontColor=#1D3557;fillColor=#A8DADC;" value="Trip" vertex="1">
+          <mxGeometry height="230" width="330" x="110" y="600" as="geometry" />
+        </mxCell>
+        <mxCell id="DRypCOpaWV1u6YUgDZ1p-29" parent="DRypCOpaWV1u6YUgDZ1p-28" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;html=1;fontColor=#1D3557;" value="&lt;div&gt;- passenger: Passenger&lt;/div&gt;&lt;div&gt;- driver: Driver&lt;/div&gt;&lt;div&gt;- origin: Location&lt;/div&gt;&lt;div&gt;- destination: Location&lt;/div&gt;&lt;div&gt;- taxiType: String&lt;/div&gt;&lt;div&gt;- womanOnly: boolean&lt;/div&gt;&lt;div&gt;- preferred: Driver&lt;/div&gt;&lt;div&gt;- fare: double&lt;/div&gt;&lt;div&gt;- date: Date&lt;/div&gt;" vertex="1">
+          <mxGeometry height="144" width="330" y="26" as="geometry" />
+        </mxCell>
+        <mxCell id="DRypCOpaWV1u6YUgDZ1p-30" parent="DRypCOpaWV1u6YUgDZ1p-28" style="line;strokeWidth=1;fillColor=none;align=left;verticalAlign=middle;spacingTop=-1;spacingLeft=3;spacingRight=3;rotatable=0;labelPosition=right;points=[];portConstraint=eastwest;strokeColor=inherit;labelPerimeter=1;fontColor=#1D3557;" value="" vertex="1">
+          <mxGeometry height="8" width="330" y="170" as="geometry" />
+        </mxCell>
+        <mxCell id="DRypCOpaWV1u6YUgDZ1p-31" parent="DRypCOpaWV1u6YUgDZ1p-28" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;html=1;fontColor=#1D3557;" value="&lt;div&gt;+ getFare(): double&lt;/div&gt;&lt;div&gt;+ getDate(): Date&lt;/div&gt;" vertex="1">
+          <mxGeometry height="52" width="330" y="178" as="geometry" />
+        </mxCell>
+        <mxCell id="DRypCOpaWV1u6YUgDZ1p-32" parent="1" style="swimlane;fontStyle=1;align=center;verticalAlign=top;childLayout=stackLayout;horizontal=1;startSize=30;horizontalStack=0;resizeParent=1;resizeParentMax=0;resizeLast=0;collapsible=1;marginBottom=0;whiteSpace=wrap;html=1;strokeColor=#457B9D;fontColor=#1D3557;fillColor=#A8DADC;" value="Location" vertex="1">
+          <mxGeometry height="120" width="230" x="530" y="610" as="geometry" />
+        </mxCell>
+        <mxCell id="DRypCOpaWV1u6YUgDZ1p-33" parent="DRypCOpaWV1u6YUgDZ1p-32" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;html=1;fontColor=#1D3557;" value="&lt;div&gt;- latitude: double&lt;/div&gt;&lt;div&gt;- longitude: double&lt;/div&gt;" vertex="1">
+          <mxGeometry height="47" width="230" y="30" as="geometry" />
+        </mxCell>
+        <mxCell id="DRypCOpaWV1u6YUgDZ1p-34" parent="DRypCOpaWV1u6YUgDZ1p-32" style="line;strokeWidth=1;fillColor=none;align=left;verticalAlign=middle;spacingTop=-1;spacingLeft=3;spacingRight=3;rotatable=0;labelPosition=right;points=[];portConstraint=eastwest;strokeColor=inherit;labelPerimeter=1;fontColor=#1D3557;" value="" vertex="1">
+          <mxGeometry height="8" width="230" y="77" as="geometry" />
+        </mxCell>
+        <mxCell id="DRypCOpaWV1u6YUgDZ1p-35" parent="DRypCOpaWV1u6YUgDZ1p-32" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;html=1;fontColor=#1D3557;" value="+ distanceTo(other: Location): double" vertex="1">
+          <mxGeometry height="35" width="230" y="85" as="geometry" />
+        </mxCell>
+        <mxCell id="DRypCOpaWV1u6YUgDZ1p-36" edge="1" parent="1" source="DRypCOpaWV1u6YUgDZ1p-28" style="endArrow=diamondThin;endFill=0;endSize=24;html=1;rounded=0;strokeColor=light-dark(#0c0d0d, #6493b0);fontColor=#1D3557;defaultLabelBackgroundColor=page;labelPadding=0 4;fillColor=#A8DADC;exitX=0.622;exitY=0.006;exitDx=0;exitDy=0;exitPerimeter=0;entryX=0.009;entryY=0.95;entryDx=0;entryDy=0;entryPerimeter=0;" target="DRypCOpaWV1u6YUgDZ1p-15" value="">
+          <mxGeometry relative="1" width="160" as="geometry">
+            <mxPoint x="360" y="530" as="sourcePoint" />
+            <mxPoint x="520" y="530" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="DRypCOpaWV1u6YUgDZ1p-37" edge="1" parent="1" source="DRypCOpaWV1u6YUgDZ1p-7" style="endArrow=none;html=1;rounded=0;strokeColor=light-dark(#151414, #6493b0);fontColor=#1D3557;defaultLabelBackgroundColor=page;labelPadding=0 4;fillColor=#A8DADC;orthogonal=1;entryX=0.5;entryY=0;entryDx=0;entryDy=0;exitX=0.5;exitY=0;exitDx=0;exitDy=0;" target="DRypCOpaWV1u6YUgDZ1p-12" value="">
+          <mxGeometry height="50" relative="1" width="50" x="-0.0306" as="geometry">
+            <Array as="points">
+              <mxPoint x="120" y="250" />
+              <mxPoint x="725" y="250" />
+            </Array>
+            <mxPoint x="120" y="250" as="sourcePoint" />
+            <mxPoint x="720" y="210" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="DRypCOpaWV1u6YUgDZ1p-40" edge="1" parent="1" source="DRypCOpaWV1u6YUgDZ1p-28" style="endArrow=none;html=1;rounded=0;strokeColor=#000000;fontColor=#1D3557;defaultLabelBackgroundColor=page;labelPadding=0 4;fillColor=#A8DADC;exitX=0.185;exitY=0.007;exitDx=0;exitDy=0;exitPerimeter=0;entryX=0.75;entryY=1;entryDx=0;entryDy=0;" target="DRypCOpaWV1u6YUgDZ1p-7" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="410" y="560" as="sourcePoint" />
+            <mxPoint x="460" y="510" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="DRypCOpaWV1u6YUgDZ1p-41" edge="1" parent="1" source="DRypCOpaWV1u6YUgDZ1p-32" style="endArrow=none;html=1;rounded=0;strokeColor=#000000;fontColor=#1D3557;defaultLabelBackgroundColor=page;labelPadding=0 4;fillColor=#A8DADC;exitX=0.601;exitY=-0.011;exitDx=0;exitDy=0;entryX=0.25;entryY=1;entryDx=0;entryDy=0;exitPerimeter=0;" target="DRypCOpaWV1u6YUgDZ1p-12" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="410" y="560" as="sourcePoint" />
+            <mxPoint x="460" y="510" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
